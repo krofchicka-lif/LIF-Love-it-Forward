@@ -129,10 +129,10 @@ p.gap{margin-top:32px}
 .pulse-live .pr{position:absolute;top:50%;left:50%;width:220px;height:220px;transform:translate(-50%,-50%);border-radius:50%;border:1px solid rgba(47,43,43,.07);animation:prpulse 7s ease-in-out infinite}
 .pulse-live .store{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:12;width:74px;height:74px;border-radius:50%;background:var(--nb);color:var(--air);display:grid;place-items:center;text-align:center;font-weight:700;font-size:10px;letter-spacing:.12em;text-transform:uppercase;line-height:1.2;box-shadow:0 6px 20px rgba(47,43,43,.25)}
 .br{position:absolute;inset:0;z-index:10;pointer-events:none}
-.bn{position:absolute;width:26px;height:26px;border-radius:50%;transform:translate(-50%,-50%) scale(0);display:flex;align-items:center;justify-content:center;transition:transform .55s cubic-bezier(.34,1.56,.64,1),opacity .4s;opacity:0}
+.bn{position:absolute;width:30px;height:30px;border-radius:50%;transform:translate(-50%,-50%) scale(0);display:flex;align-items:center;justify-content:center;transition:transform .55s cubic-bezier(.34,1.56,.64,1),opacity .4s;opacity:0}
 .bn.vis{transform:translate(-50%,-50%) scale(1);opacity:1}
-.bn-circle{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 14px rgba(0,0,0,.15)}
-.bn-init{font-size:10px;font-weight:700;color:rgba(255,255,255,.95)}
+.bn-circle{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 14px rgba(0,0,0,.15)}
+.bn-init{font-size:10.5px;font-weight:700;letter-spacing:.02em;color:rgba(255,255,255,.95)}
 .bp{position:absolute;inset:-4px;border-radius:50%;border:1.5px solid var(--bcol);opacity:0;animation:bpulse 3s ease-in-out infinite}
 .bn.vis .bp{opacity:.45}
 @keyframes bpulse{0%,100%{transform:scale(1);opacity:.45}50%{transform:scale(1.5);opacity:0}}
@@ -662,9 +662,9 @@ AAAAIGZ0eXBpc29tAAACAGlzb21pc28yYXZjMW1wNDEAAF5/bW9vdgAAAGxtdmhkAAAAAAAAAAAAAAAA
     const S = { intro: statEl('intro'), first: statEl('first'), spend: statEl('spend'), again: statEl('again') };
     const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const BDATA = [
-      {col:'#C4724A',i:'J'},{col:'#C4A25A',i:'M'},{col:'#D4604A',i:'C'},{col:'#B89A6A',i:'N'},{col:'#9B7AC4',i:'S'},{col:'#5C7EA0',i:'L'},
-      {col:'#6B8C6B',i:'R'},{col:'#4A7C59',i:'P'},{col:'#2D4A6B',i:'S'},{col:'#5C8AE0',i:'T'},{col:'#B8961E',i:'A'},{col:'#D4A840',i:'M'},
-      {col:'#C4724A',i:'Z'},{col:'#C86030',i:'B'},{col:'#C45A8C',i:'I'},{col:'#8A7060',i:'D'},{col:'#6B8C5A',i:'A'},{col:'#C4724A',i:'C'}
+      {col:'#C4724A',i:'AK'},{col:'#C4A25A',i:'JM'},{col:'#D4604A',i:'RS'},{col:'#B89A6A',i:'KL'},{col:'#9B7AC4',i:'NR'},{col:'#5C7EA0',i:'EE'},
+      {col:'#6B8C6B',i:'BT'},{col:'#4A7C59',i:'CP'},{col:'#2D4A6B',i:'SD'},{col:'#5C8AE0',i:'LW'},{col:'#B8961E',i:'MG'},{col:'#D4A840',i:'PH'},
+      {col:'#C4724A',i:'TA'},{col:'#C86030',i:'ZO'},{col:'#C45A8C',i:'DB'},{col:'#8A7060',i:'IC'},{col:'#6B8C5A',i:'AN'},{col:'#C4724A',i:'CE'}
     ];
     BDATA.forEach(d => {
       const el = document.createElement('div');
