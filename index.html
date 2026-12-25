@@ -872,6 +872,9 @@ p,li,dd,figcaption{text-wrap:pretty}
 @keyframes nudge{0%{transform:translateY(-25%) rotate(-1.2deg)}18%{transform:translateY(-27.5%) rotate(-4.2deg)}38%{transform:translateY(-26%) rotate(1.8deg)}58%{transform:translateY(-26.6%) rotate(-3deg)}78%{transform:translateY(-25.3%) rotate(.1deg)}100%{transform:translateY(-25%) rotate(-1.2deg)}}
 .surprise .fold.folded.nudge .fold-in{animation:nudge .8s ease-in-out}
 @media (prefers-reduced-motion:reduce){.surprise .fold.folded.nudge .fold-in{animation:none}.surprise .fold .seal{transition:none}}
+
+/* Dec 25 · "It was Amy.": the name in the Poppy box, sized like the headline boxes */
+.reveal .said .hl{padding:.06em .12em .01em;margin:0 -.04em}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -920,7 +923,7 @@ p,li,dd,figcaption{text-wrap:pretty}
         <p>Then you find out.</p>
         <button class="btn open-note" type="button" hidden>Open it</button>
         <div class="reveal" id="reveal" tabindex="-1">
-          <p class="said">It was Amy.</p>
+          <p class="said">It was <span class="hl">Amy.</span></p>
           <p>Someone who knows you.<br>Someone who chose you.<br>Someone who wanted you to experience something they love.</p>
           <p class="title knows">The person you chose knows it was you.</p>
         </div>
@@ -1012,7 +1015,7 @@ p,li,dd,figcaption{text-wrap:pretty}
     <div class="wrap">
       <p class="kick"><span class="tape">The proof</span><span class="sub">Lifehood, <span class="nw">a wellness center in Los Angeles</span></span></p>
       <h2 id="t-proof" class="display">70% passed it on.</h2>
-      <p class="lead">143 people. No incentives.</p>
+      <p class="lead">No incentives.</p>
       <div class="btns"><a class="btn line" href="#lifehood">Read the Lifehood story</a></div>
     </div>
   </section>
